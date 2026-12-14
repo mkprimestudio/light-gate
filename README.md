@@ -46,3 +46,9 @@ An Arabic puzzle game by **MK Prime Studio**: 120 puzzles across 10 worlds, plus
 **Google Play:** web only for now, the Android build has not been made yet.
 
 **License:** MIT, see [LICENSE](LICENSE).
+
+## Screenshots
+
+| الرئيسية | لغز |
+| --- | --- |
+| <img src="screenshots/ar-home.png" width="230"> | <img src="screenshots/ar-puzzle.png" width="230"> |
